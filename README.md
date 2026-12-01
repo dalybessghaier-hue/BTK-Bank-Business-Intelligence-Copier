@@ -1,46 +1,34 @@
 # Banking Business Intelligence Project – BTK Banque
 
-## Project Overview
+## Présentation du projet
 
-This project was developed as part of my Final Year Project (PFE) at BTK Banque (Banque Tuniso-Koweïtienne).
+Ce projet a été réalisé dans le cadre de mon Projet de Fin d'Études (PFE) au sein de la BTK Banque.
 
-The main objective is to design and develop interactive dashboards to monitor and analyze the bank's commercial performance.
+L'objectif principal est de concevoir et développer des tableaux de bord interactifs pour analyser et suivre les performances commerciales de la banque.
 
-## Project Objectives
+## Objectifs
+- Analyser les activités bancaires.
+- Suivre les indicateurs clés de performance (KPI).
+- Développer des tableaux de bord interactifs.
+- Faciliter la prise de décision.
+- Estimer les ventes futures de cartes bancaires.
 
-- Analyze banking activities and services.
-- Monitor commercial performance through KPIs.
-- Develop interactive dashboards.
-- Support data-driven decision-making.
-- Predict future bank card sales using Machine Learning.
-
-## Technologies Used
-
-- **Power BI:** Data visualization and interactive dashboards.
-- **Talend Open Studio:** ETL processes and data integration.
-- **PostgreSQL:** Database management.
-- **Python:** Data analysis and Machine Learning.
-- **Scikit-learn:** Predictive modeling.
+## Technologies utilisées
+- Power BI
+- Talend Open Studio
+- PostgreSQL
+- Python
+- Scikit-learn
 
 ## Machine Learning
-
-Several models were studied:
+Modèles étudiés :
 - Linear Regression
 - Random Forest
 - Support Vector Regression (SVR)
 
-Random Forest was selected for the predictive analysis of bank card sales.
+Random Forest a été retenu pour la modélisation prédictive des ventes de cartes bancaires.
 
-## Project Structure
-
-- PowerBI-Dashboards
-- Talend-ETL
-- PostgreSQL
-- Python-Machine-Learning
-- Dashboard-Screenshots
-
-## Author
-
+## Auteur
 Mohamed Ali Bessghaier
 
-Computer Science Engineer – Business Intelligence
+Ingénieur en informatique – Spécialité Business Intelligence
