@@ -32,3 +32,6 @@ Random Forest a été retenu pour la modélisation prédictive des ventes de car
 Mohamed Ali Bessghaier
 
 Ingénieur en informatique – Spécialité Business Intelligence
+## 🎥 Présentation vidéo du projet
+
+[▶️ Regarder la vidéo de mon projet PFE](https://drive.google.com/file/d/1U89s1aQ9b0ylHKO6H7b_PCoBwTjJ1Vmy/view)
